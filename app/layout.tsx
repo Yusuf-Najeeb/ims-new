@@ -15,8 +15,30 @@ const robotoMono = Roboto_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "IMS Electrical Services",
-  description: "IMS Electrical Services Website",
+  title: "IMS Electricals Website",
+  description: "IMS Electrical company official website",
+  generator: "Next.js",
+  authors: [{ name: "Yusuf Muhammad Najeeb" }],
+  creator: "Yusuf Muhammad Najeeb",
+  referrer: "origin-when-cross-origin",
+  keywords: [
+    "Engineer",
+    "Electrical Engineer",
+    "Wiring",
+    "Conduit",
+    "Solar Installation",
+    "Sound system installation",
+    "Electrical Installation",
+    "IMS",
+    "IMS Electricals",
+    "CCTV Installation",
+  ],
+  publisher: "Yusuf Muhammad Najeeb",
+  formatDetection: {
+    email: true,
+    address: true,
+    telephone: true,
+  },
 };
 
 export default function RootLayout({
