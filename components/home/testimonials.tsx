@@ -65,9 +65,9 @@ export default function Testimonials() {
         {testimonials.map((testimony, index) => (
           <div
             key={index}
-            className="bg-white shadow-md p-8 text-center transition-transform duration-300 hover:shadow-lg flex flex-col items-center gap-y-8 gap-x-8"
+            className="bg-white shadow-md p-8 text-center transition-transform duration-300 hover:shadow-lg flex flex-col items-center gap-y-8 gap-x-8 sm:py-12"
           >
-            <p className="text-gray-600 text-left text-xl sm:text-center sm:text-3xl font-mono italic">
+            <p className="text-gray-600 text-left text-xl sm:text-center sm:text-2xl font-mono italic">
               {testimony.description}
             </p>
             <div className="flex justify-center items-center gap-4 text-left mx-auto my-8">
